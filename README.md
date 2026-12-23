@@ -16,6 +16,13 @@
 
 <br/><br/>
 
+<a href="https://ieeexplore.ieee.org/document/11385607"><img src="https://img.shields.io/badge/IEEE-PUBLISHED-3B82F6?style=for-the-badge&logoColor=white&labelColor=05070B&logo=ieee" alt="IEEE: published" /></a>
+<a href="#-research--publications"><img src="https://img.shields.io/badge/PATENTS-2_FILED-8B5CF6?style=for-the-badge&logoColor=white&labelColor=05070B" alt="Patents: 2 filed" /></a>
+<a href="#-achievements--recognition"><img src="https://img.shields.io/badge/EC--COUNCIL-CEH_v13-22D3EE?style=for-the-badge&logoColor=white&labelColor=05070B" alt="EC-Council: CEH v13" /></a>
+<a href="https://github.com/search?q=author%3ASatyanderkaushik2004+is%3Apr&type=pullrequests"><img src="https://img.shields.io/badge/OPEN_SOURCE_PRs_SUBMITTED-HUGGING_FACE_%C2%B7_PYTORCH_%C2%B7_GOOGLE_ADK-F59E0B?style=for-the-badge&logoColor=white&labelColor=05070B&logo=github" alt="Open source PRs submitted: Hugging Face, PyTorch, Google ADK" /></a>
+
+<br/><br/>
+
 <i>"Turning ideas into real-world impact."</i>
 </div>
 <div align="center">
@@ -231,7 +238,7 @@ Security-focused file sharing — encrypted workflows and QR-based sharing links
 ![Python](https://img.shields.io/badge/Python-05070B?style=flat-square&color=22C55E)
 ![Privacy First](https://img.shields.io/badge/Privacy_First-05070B?style=flat-square&color=22C55E)
 
-[Working Site](https://vyomedu.in/) · [Repo →](https://github.com/Satyanderkaushik2004/vyom)
+[Working Site](https://vyomedu.in/) · [Repo →](https://github.com/Satyanderkaushik2004/Classmind)
 
 </td>
 <td width="33%">
@@ -258,8 +265,6 @@ Security-focused file sharing — encrypted workflows and QR-based sharing links
 ![Security](https://img.shields.io/badge/Security-05070B?style=flat-square&color=8B5CF6)
 ![Encryption](https://img.shields.io/badge/Encryption-05070B?style=flat-square&color=8B5CF6)
 ![QR](https://img.shields.io/badge/QR-05070B?style=flat-square&color=8B5CF6)
-
-[Repo →](https://github.com/Satyanderkaushik2004/bitvault)
 
 </td>
 </tr>
