@@ -19,7 +19,7 @@
 <a href="https://ieeexplore.ieee.org/document/11385607"><img src="https://img.shields.io/badge/IEEE-PUBLISHED-3B82F6?style=for-the-badge&logoColor=white&labelColor=05070B&logo=ieee" alt="IEEE: published" /></a>
 <a href="#-research--publications"><img src="https://img.shields.io/badge/PATENTS-2_FILED-8B5CF6?style=for-the-badge&logoColor=white&labelColor=05070B" alt="Patents: 2 filed" /></a>
 <a href="#-achievements--recognition"><img src="https://img.shields.io/badge/EC--COUNCIL-CEH_v13-22D3EE?style=for-the-badge&logoColor=white&labelColor=05070B" alt="EC-Council: CEH v13" /></a>
-<a href="https://github.com/search?q=author%3ASatyanderkaushik2004+is%3Apr&type=pullrequests"><img src="https://img.shields.io/badge/OPEN_SOURCE_PRs_SUBMITTED-HUGGING_FACE_%C2%B7_PYTORCH_%C2%B7_GOOGLE_ADK-F59E0B?style=for-the-badge&logoColor=white&labelColor=05070B&logo=github" alt="Open source PRs submitted: Hugging Face, PyTorch, Google ADK" /></a>
+<a href="https://github.com/search?q=author%3ASatyanderkaushik2004+is%3Apr+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/OPEN_SOURCE_PRs_SUBMITTED-HUGGING_FACE_%C2%B7_PYTORCH_%C2%B7_GOOGLE_ADK-F59E0B?style=for-the-badge&logoColor=white&labelColor=05070B&logo=github" alt="Open source PRs submitted: Hugging Face, PyTorch, Google ADK" /></a>
 
 <br/><br/>
 
@@ -252,7 +252,7 @@ Security-focused file sharing — encrypted workflows and QR-based sharing links
 ![LLM Orchestration](https://img.shields.io/badge/LLM_Orchestration-05070B?style=flat-square&color=3B82F6)
 ![Agents](https://img.shields.io/badge/Agents-05070B?style=flat-square&color=3B82F6)
 
-[Repo →](https://github.com/Satyanderkaushik2004/kairos)
+[Repo →](https://github.com/Satyanderkaushik2004/KAII)
 
 </td>
 <td width="33%">
