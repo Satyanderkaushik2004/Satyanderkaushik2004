@@ -326,6 +326,7 @@ Security-focused file sharing — encrypted workflows and QR-based sharing links
 
 | | |
 |:---|:---|
+| 🐞 **Credited by OpenAI** | Reported a Hindi/Bengali voice bug in the OpenAI Agents SDK ([#7028](https://github.com/openai/openai-agents-python/issues/7028)); OpenAI merged a fix ([#7032](https://github.com/openai/openai-agents-python/pull/7032)) |
 | 🚀 **Founder — ICA Innovation Club** | Grew and leads a 200+ member university innovation community |
 | 🎤 **Guest Speaker** | AI & quantum computing sessions for 100+ students |
 | 🏆 **Event President** | Ran a 24-hour hackathon with 300+ participants |
