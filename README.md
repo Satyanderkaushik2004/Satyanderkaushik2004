@@ -55,6 +55,7 @@ Founder — ICA Innovation Club
 
 [![GitHub](https://img.shields.io/badge/GitHub-05070B?style=for-the-badge&logo=github&logoColor=8B5CF6)](https://github.com/Satyanderkaushik2004)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-05070B?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://linkedin.com/in/satyanderkaushik)
+[![ORCID](https://img.shields.io/badge/ORCID-05070B?style=for-the-badge&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0007-3950-0247)
 [![Portfolio](https://img.shields.io/badge/Portfolio-05070B?style=for-the-badge&logo=vercel&logoColor=22D3EE)](https://vyomedu.in/)
 
 <br/>
@@ -279,9 +280,9 @@ Security-focused file sharing — encrypted workflows and QR-based sharing links
 
 | Status | Work | Venue |
 |:---|:---|:---|
-| ![Published](https://img.shields.io/badge/PUBLISHED-22C55E?style=flat-square&labelColor=05070B) | [**Karana** — Post-Quantum Secure AI Surveillance System for Autonomous Multimodal Threat Detection](https://ieeexplore.ieee.org/document/11385607) | IEEE Conference, 2025 |
+| ![Published](https://img.shields.io/badge/PUBLISHED-22C55E?style=flat-square&labelColor=05070B) | [**Karana** — Post-Quantum Secure AI Surveillance System for Autonomous Multimodal Threat Detection](https://ieeexplore.ieee.org/document/11385607) | IEEE Conference (IETACS), 2025 · [DOI](https://doi.org/10.1109/IETACS68750.2025.11385607) |
 | ![Accepted](https://img.shields.io/badge/ACCEPTED-8B5CF6?style=flat-square&labelColor=05070B) | **Threat Modeling and Attack Surface Analysis in AI-Driven IoT Systems** | Book Chapter — *Cybersecurity in the Age of AI and IoT* |
-| ![Under Review](https://img.shields.io/badge/UNDER%20REVIEW-F59E0B?style=flat-square&labelColor=05070B) | [**BLEED** — A Stateless, Encrypted BLE Broadcast Protocol for Secure Communication](https://drive.google.com/file/d/1G1ktDJAl8HO-dkc-XqfWgqnpGBxflckE/view?usp=sharing) | — |
+| ![Under Revision](https://img.shields.io/badge/UNDER%20REVISION-F59E0B?style=flat-square&labelColor=05070B) | [**BLEED** — A Stateless, Encrypted BLE Broadcast Protocol for Secure and Passive Communication in Disasters](https://drive.google.com/file/d/1G1ktDJAl8HO-dkc-XqfWgqnpGBxflckE/view?usp=sharing) | *Security and Privacy* (Wiley) |
 | ![Working Paper](https://img.shields.io/badge/WORKING%20PAPER-3B82F6?style=flat-square&labelColor=05070B) | [**Sahay AI** — Self-Healing Adaptive Multi-Model AI Orchestration Framework](https://drive.google.com/file/d/1cqkRIkDO_A1YfmMWn5VMNHWTlk_VXyy0/view?usp=sharing) | — |
 | ![Working Paper](https://img.shields.io/badge/WORKING%20PAPER-3B82F6?style=flat-square&labelColor=05070B) | [**QTrialNet** — Quantum Search Framework for Multi-Hypothesis Evaluation](https://drive.google.com/file/d/1E-KlOw8FoDyPFEvMkEusi15hWv-39Oie/view?usp=sharing) | — |
 | ![Working Paper](https://img.shields.io/badge/WORKING%20PAPER-3B82F6?style=flat-square&labelColor=05070B) | [**CollabCast** — Unified Digital Collaboration Platform](https://drive.google.com/file/d/1FjV31-96MJ3p_46xyBdspr_ABKC6Utlu/view?usp=drive_link) | — |
@@ -328,9 +329,9 @@ Security-focused file sharing — encrypted workflows and QR-based sharing links
 | 🚀 **Founder — ICA Innovation Club** | Grew and leads a 200+ member university innovation community |
 | 🎤 **Guest Speaker** | AI & quantum computing sessions for 100+ students |
 | 🏆 **Event President** | Ran a 24-hour hackathon with 300+ participants |
-| 📚 **Self-Published Author** | 6 technical books (programming workbooks & research templates) via Amazon KDP |
+| 📚 **Self-Published Author** | 6 books via Amazon KDP, including programming workbooks & research templates |
 
-**Certifications:** EC-Council CEH v13 · CompTIA Data+ · Government-certified C/C++ and Java/JavaScript programming · 100 Days of Python · Linux Bootcamp
+**Certifications:** Hugging Face Agents Course & MCP Course (Unit 1 each) · EC-Council CEH v13 (Certificate of Attendance) · CompTIA Data+ · Government-certified C/C++ and Java/JavaScript programming · 100 Days of Python · Linux Bootcamp
 <br/>
 
 ## 🤝 Let's Connect
@@ -339,6 +340,7 @@ Security-focused file sharing — encrypted workflows and QR-based sharing links
 
 [![GitHub](https://img.shields.io/badge/GitHub-05070B?style=for-the-badge&logo=github&logoColor=8B5CF6)](https://github.com/Satyanderkaushik2004)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-05070B?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://linkedin.com/in/satyanderkaushik)
+[![ORCID](https://img.shields.io/badge/ORCID-05070B?style=for-the-badge&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0007-3950-0247)
 [![Email](https://img.shields.io/badge/Email-05070B?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:satyanderkaushik2004@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-05070B?style=for-the-badge&logo=vercel&logoColor=8B5CF6)](https://vyomedu.in/)
 
